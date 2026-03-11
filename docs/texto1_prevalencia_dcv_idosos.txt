@@ -1,0 +1,30 @@
+Análise da prevalência de doenças cardiovasculares e fatores associados em idosos, 2000-2010
+
+Autores: Kaio Henrique Correa Massa, Yeda Aparecida Oliveira Duarte, Alexandre Dias Porto Chiavegatto Filho
+Fonte: SciELO - Ciência & Saúde Coletiva, v.24, n.1, p.105-114, 2019
+
+Resumo
+
+Este estudo analisou a mudança na prevalência de doença cardiovascular (DCV) entre 2000 e 2010 e sua associação com fatores socioeconômicos e de risco em idosos de São Paulo. Utilizando dados do Estudo SABE, foram observadas prevalências de 17,9% em 2000, 22,2% em 2006 e 22,9% em 2010. Modelos multinível bayesianos revelaram aumento estatisticamente significativo em 2006 e 2010 comparado a 2000, mesmo após ajuste para características individuais. A DCV mostrou associação com maior idade, histórico de tabagismo, diabetes e hipertensão, enquanto apresentou relação inversa com consumo de álcool.
+
+Introdução
+
+As doenças cardiovasculares constituem a principal responsável por anos de vida perdidos ajustados por incapacidade em idosos. No Brasil, representam 27,7% dos óbitos. Embora a mortalidade por DCV tenha reduzido recentemente, a morbidade permanece em elevação, representando o maior impacto nos custos de internações hospitalares. Este estudo busca analisar mudanças na morbidade cardiovascular em idosos paulistanos durante uma década.
+
+Metodologia
+
+O estudo analisou dados do Estudo de Saúde, Bem-Estar e Envelhecimento (SABE), pesquisa de múltiplas coortes com amostras representativas de idosos residentes em São Paulo nos anos 2000, 2006 e 2010. Os dados foram coletados mediante entrevistas domiciliares utilizando questionário abrangente sobre saúde, medicamentos e estado funcional.
+
+A variável dependente foi presença de doença cardiovascular, obtida pela resposta positiva a pergunta sobre diagnóstico médico de problemas cardíacos. Variáveis independentes incluíram características demográficas, socioeconômicas, comportamentais e comorbidades. Utilizaram-se modelos de regressão logística para análises separadas por ano e modelos multinível bayesianos para avaliação de diferenças temporais.
+
+Resultados
+
+As amostras incluíram 2.143 (2000), 1.413 (2006) e 1.333 (2010) idosos com 60 anos ou mais. Aproximadamente 59% eram mulheres em todos os períodos. Observou-se diminuição de indivíduos com baixa escolaridade e aumento de sobrepeso (40,9% em 2000 para 55,1% em 2010). A prevalência de diabetes aumentou de 16,7% para 25,2%, enquanto hipertensão aumentou de 53,1% para 66,8%.
+
+A análise multinível demonstrou aumento significativo de DCV em 2006 (OR=3,20) e 2010 (OR=2,98) comparado a 2000, mesmo após ajuste estatístico. Não houve diferença significativa entre 2006 e 2010 após ajuste. Idade avançada, tabagismo prévio, diabetes e hipertensão apresentaram associações significativas com DCV. Consumo de álcool mostrou associação inversa com doença cardiovascular.
+
+Discussão
+
+O estudo confirmou aumento geral na prevalência de DCV em idosos paulistanos na última década. Este aumento persistiu mesmo após controle de variáveis individuais, sugerindo influência de fatores contextuais. A associação com idade avançada corrobora literatura sobre envelhecimento como fator de risco para doenças crônicas.
+
+A manutenção de níveis elevados de hipertensão e diabetes, bem como o aumento de sobrepeso, destacam importância de políticas de controle e prevenção. Embora redução de mortalidade cardiovascular tenha sido observada globalmente, a morbidade permanece como preocupação central de saúde pública, especialmente considerando o envelhecimento acelerado da população brasileira.

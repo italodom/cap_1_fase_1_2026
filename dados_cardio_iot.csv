@@ -1,0 +1,151 @@
+id_paciente,idade,sexo,pressao_sistolica,pressao_diastolica,colesterol_total,colesterol_hdl,colesterol_ldl,triglicerides,frequencia_cardiaca,glicemia_jejum,imc,tabagismo,diabetes,historico_familiar_cardiaco,atividade_fisica,dor_toracica,falta_de_ar,palpitacoes,tontura,resultado_ecg,doenca_cardiaca
+1,65,M,104,77,212,44,105,132,98,92,31.2,Sim,Sim,Sim,Leve,Típica,Sim,Sim,Não,Normal,Sim
+2,42,M,146,70,258,51,141,159,68,156,20.7,Não,Sim,Não,Moderada,Atípica,Sim,Não,Sim,Anormalidade ST-T,Sim
+3,43,F,134,72,167,32,128,228,60,129,37.1,Não,Não,Não,Moderada,Típica,Não,Não,Sim,Hipertrofia ventricular esquerda,Não
+4,84,M,144,100,193,64,132,163,84,167,24.3,Ex-fumante,Sim,Não,Sedentário,Típica,Sim,Não,Não,Anormalidade ST-T,Sim
+5,83,F,119,91,251,71,187,153,71,105,23.8,Ex-fumante,Não,Não,Intensa,Atípica,Sim,Sim,Não,Normal,Não
+6,80,M,115,100,190,80,178,385,59,168,26.7,Não,Não,Sim,Sedentário,Atípica,Não,Sim,Não,Anormalidade ST-T,Sim
+7,25,F,127,71,279,36,146,339,93,120,21.8,Sim,Sim,Não,Intensa,Nenhuma,Sim,Não,Não,Normal,Sim
+8,81,M,111,91,167,78,102,145,97,191,38.9,Sim,Não,Não,Leve,Típica,Não,Não,Não,Anormalidade ST-T,Não
+9,53,M,115,74,166,51,75,381,90,128,31.2,Sim,Sim,Sim,Leve,Nenhuma,Sim,Não,Sim,Hipertrofia ventricular esquerda,Sim
+10,67,F,116,94,183,76,191,204,105,191,35.9,Sim,Sim,Sim,Intensa,Atípica,Não,Não,Não,Hipertrofia ventricular esquerda,Sim
+11,66,M,106,85,236,36,133,178,67,184,21.5,Sim,Não,Não,Leve,Nenhuma,Não,Sim,Sim,Hipertrofia ventricular esquerda,Não
+12,78,M,110,75,192,56,194,326,68,172,37.9,Sim,Não,Sim,Intensa,Atípica,Não,Não,Não,Hipertrofia ventricular esquerda,Não
+13,75,F,114,72,225,43,84,376,102,85,34.6,Sim,Sim,Não,Leve,Nenhuma,Sim,Sim,Sim,Hipertrofia ventricular esquerda,Sim
+14,80,M,131,67,295,45,80,397,60,177,32.6,Ex-fumante,Não,Não,Leve,Atípica,Sim,Não,Não,Normal,Não
+15,44,F,118,64,152,59,95,117,89,124,29.4,Sim,Não,Sim,Leve,Atípica,Não,Sim,Não,Hipertrofia ventricular esquerda,Não
+16,64,M,144,95,226,72,96,148,71,99,37.6,Ex-fumante,Sim,Não,Moderada,Típica,Não,Sim,Não,Hipertrofia ventricular esquerda,Sim
+17,82,M,111,100,258,47,81,81,76,103,32.2,Não,Sim,Não,Intensa,Nenhuma,Sim,Sim,Sim,Hipertrofia ventricular esquerda,Sim
+18,48,M,126,68,160,49,163,100,77,123,33.2,Ex-fumante,Sim,Não,Intensa,Típica,Sim,Sim,Sim,Anormalidade ST-T,Sim
+19,72,F,154,86,213,47,110,135,79,79,37.0,Sim,Sim,Não,Moderada,Atípica,Sim,Sim,Sim,Hipertrofia ventricular esquerda,Sim
+20,46,F,154,64,221,52,200,284,98,154,38.7,Sim,Não,Sim,Moderada,Nenhuma,Sim,Não,Não,Hipertrofia ventricular esquerda,Não
+21,52,M,124,96,198,46,81,303,55,120,26.3,Sim,Não,Não,Sedentário,Atípica,Não,Não,Não,Anormalidade ST-T,Não
+22,60,M,114,86,320,54,114,395,91,147,27.2,Sim,Não,Não,Leve,Não-cardíaca,Não,Não,Não,Anormalidade ST-T,Não
+23,57,F,151,70,318,35,142,343,97,155,20.5,Sim,Não,Sim,Leve,Típica,Sim,Sim,Sim,Anormalidade ST-T,Sim
+24,74,M,133,86,311,66,119,276,86,172,23.7,Ex-fumante,Sim,Sim,Intensa,Típica,Sim,Não,Sim,Hipertrofia ventricular esquerda,Sim
+25,79,M,134,68,268,72,151,306,94,199,27.7,Ex-fumante,Não,Sim,Intensa,Não-cardíaca,Não,Sim,Não,Hipertrofia ventricular esquerda,Não
+26,40,F,126,64,223,45,139,251,75,90,21.5,Sim,Não,Sim,Leve,Nenhuma,Não,Não,Não,Hipertrofia ventricular esquerda,Não
+27,28,M,148,86,249,79,75,374,79,192,18.6,Não,Não,Não,Intensa,Típica,Não,Sim,Não,Anormalidade ST-T,Não
+28,49,F,141,85,192,59,102,398,89,76,38.0,Ex-fumante,Sim,Sim,Intensa,Típica,Não,Sim,Sim,Anormalidade ST-T,Sim
+29,38,F,117,81,247,47,177,209,108,90,28.6,Ex-fumante,Sim,Não,Leve,Nenhuma,Sim,Sim,Sim,Normal,Não
+30,64,M,117,68,271,72,99,368,68,189,33.5,Não,Sim,Sim,Leve,Atípica,Sim,Sim,Não,Hipertrofia ventricular esquerda,Não
+31,49,F,159,72,169,67,132,132,99,147,36.8,Ex-fumante,Sim,Sim,Moderada,Não-cardíaca,Não,Sim,Não,Normal,Não
+32,77,F,111,87,242,70,187,158,82,115,34.3,Ex-fumante,Não,Não,Intensa,Não-cardíaca,Não,Não,Sim,Normal,Sim
+33,53,M,148,89,295,69,167,252,56,196,36.8,Sim,Não,Sim,Moderada,Atípica,Não,Não,Não,Hipertrofia ventricular esquerda,Sim
+34,85,M,112,75,254,61,131,323,96,195,28.1,Sim,Sim,Não,Leve,Não-cardíaca,Sim,Não,Não,Anormalidade ST-T,Não
+35,47,F,146,95,234,52,186,218,74,134,23.5,Ex-fumante,Sim,Não,Sedentário,Típica,Sim,Sim,Não,Anormalidade ST-T,Não
+36,73,F,110,72,225,44,162,171,74,73,33.7,Sim,Não,Sim,Sedentário,Atípica,Sim,Não,Sim,Normal,Não
+37,55,F,129,81,197,33,134,324,62,86,27.1,Sim,Sim,Sim,Leve,Atípica,Sim,Sim,Sim,Hipertrofia ventricular esquerda,Não
+38,63,M,151,93,247,58,183,232,110,179,25.1,Ex-fumante,Sim,Sim,Leve,Típica,Não,Sim,Sim,Normal,Sim
+39,29,M,95,86,265,74,190,229,57,129,24.7,Não,Não,Sim,Leve,Atípica,Sim,Não,Sim,Hipertrofia ventricular esquerda,Sim
+40,34,F,148,69,168,33,112,237,93,143,27.9,Não,Não,Não,Moderada,Não-cardíaca,Não,Sim,Sim,Anormalidade ST-T,Não
+41,63,F,103,65,208,73,75,217,91,80,34.9,Sim,Não,Não,Moderada,Típica,Não,Não,Sim,Anormalidade ST-T,Sim
+42,46,F,141,66,191,51,175,333,73,172,36.0,Ex-fumante,Sim,Não,Sedentário,Atípica,Não,Não,Sim,Anormalidade ST-T,Não
+43,77,M,147,94,268,56,83,176,88,162,31.9,Não,Não,Sim,Leve,Atípica,Sim,Não,Não,Hipertrofia ventricular esquerda,Sim
+44,26,M,140,70,229,65,73,362,81,93,23.3,Sim,Não,Sim,Leve,Não-cardíaca,Não,Não,Não,Anormalidade ST-T,Não
+45,40,F,133,69,248,42,200,149,110,87,24.4,Não,Não,Não,Sedentário,Atípica,Não,Não,Sim,Anormalidade ST-T,Não
+46,47,F,134,94,246,59,152,176,99,131,30.8,Sim,Não,Sim,Moderada,Não-cardíaca,Não,Não,Sim,Anormalidade ST-T,Não
+47,33,F,151,66,262,36,186,87,101,106,27.3,Ex-fumante,Sim,Sim,Intensa,Atípica,Não,Não,Sim,Anormalidade ST-T,Não
+48,79,F,125,100,274,64,79,396,59,130,32.1,Não,Sim,Sim,Intensa,Nenhuma,Sim,Não,Sim,Hipertrofia ventricular esquerda,Sim
+49,26,M,115,63,225,52,165,300,64,132,29.9,Ex-fumante,Sim,Sim,Leve,Nenhuma,Não,Sim,Não,Hipertrofia ventricular esquerda,Sim
+50,54,F,129,76,320,30,189,227,98,110,20.1,Não,Não,Não,Moderada,Não-cardíaca,Não,Sim,Não,Anormalidade ST-T,Sim
+51,49,F,135,78,225,31,171,220,55,82,38.1,Ex-fumante,Não,Não,Leve,Atípica,Sim,Sim,Não,Hipertrofia ventricular esquerda,Não
+52,74,M,144,66,310,71,80,238,105,182,19.2,Não,Sim,Sim,Moderada,Atípica,Não,Sim,Sim,Normal,Não
+53,81,F,139,92,219,40,135,326,106,145,34.6,Não,Sim,Não,Sedentário,Típica,Sim,Não,Não,Normal,Não
+54,25,F,129,67,266,53,137,379,79,165,20.8,Sim,Não,Sim,Moderada,Típica,Sim,Não,Não,Hipertrofia ventricular esquerda,Sim
+55,33,M,156,62,227,61,99,129,70,104,26.9,Não,Não,Sim,Intensa,Nenhuma,Não,Não,Não,Normal,Não
+56,38,F,125,75,242,36,164,358,96,161,19.8,Não,Sim,Sim,Intensa,Nenhuma,Sim,Sim,Sim,Anormalidade ST-T,Sim
+57,33,M,100,95,203,67,125,199,76,107,35.5,Ex-fumante,Sim,Não,Leve,Típica,Não,Sim,Sim,Hipertrofia ventricular esquerda,Não
+58,33,M,118,75,300,50,74,169,71,83,21.2,Não,Sim,Sim,Intensa,Não-cardíaca,Não,Sim,Não,Hipertrofia ventricular esquerda,Sim
+59,64,M,148,93,227,59,77,111,85,172,27.7,Sim,Não,Não,Sedentário,Nenhuma,Não,Sim,Sim,Normal,Sim
+60,65,F,127,98,285,48,186,338,93,180,20.6,Ex-fumante,Sim,Sim,Intensa,Não-cardíaca,Sim,Não,Não,Anormalidade ST-T,Sim
+61,71,M,124,87,230,72,135,271,64,191,19.9,Sim,Sim,Não,Sedentário,Atípica,Sim,Sim,Não,Hipertrofia ventricular esquerda,Sim
+62,47,F,154,63,223,68,149,260,61,199,23.1,Ex-fumante,Não,Sim,Sedentário,Atípica,Não,Sim,Não,Hipertrofia ventricular esquerda,Sim
+63,52,M,138,77,157,41,139,238,76,159,18.6,Sim,Não,Sim,Leve,Nenhuma,Sim,Sim,Não,Anormalidade ST-T,Não
+64,35,F,116,80,295,68,91,106,64,110,34.7,Sim,Sim,Não,Intensa,Não-cardíaca,Não,Não,Não,Anormalidade ST-T,Sim
+65,57,M,123,87,178,48,194,349,97,148,19.5,Não,Sim,Sim,Leve,Atípica,Sim,Sim,Não,Anormalidade ST-T,Sim
+66,25,F,142,87,194,38,167,352,100,128,29.3,Ex-fumante,Não,Sim,Intensa,Nenhuma,Não,Sim,Não,Normal,Não
+67,61,F,138,85,313,56,144,138,80,75,39.3,Sim,Não,Não,Sedentário,Não-cardíaca,Sim,Sim,Não,Hipertrofia ventricular esquerda,Sim
+68,30,F,151,79,236,44,155,166,59,200,32.1,Ex-fumante,Sim,Não,Moderada,Típica,Sim,Sim,Sim,Anormalidade ST-T,Sim
+69,63,M,150,64,195,79,196,317,103,184,33.1,Ex-fumante,Não,Não,Leve,Não-cardíaca,Sim,Não,Não,Hipertrofia ventricular esquerda,Sim
+70,42,M,120,92,168,49,188,311,57,84,26.4,Não,Sim,Sim,Intensa,Não-cardíaca,Sim,Não,Sim,Anormalidade ST-T,Não
+71,57,M,104,88,176,51,91,338,96,114,19.3,Ex-fumante,Não,Não,Leve,Atípica,Não,Não,Não,Anormalidade ST-T,Não
+72,68,M,153,100,315,51,86,248,61,168,24.6,Ex-fumante,Sim,Não,Sedentário,Típica,Não,Não,Não,Normal,Sim
+73,85,M,126,95,246,71,154,145,97,93,32.4,Não,Não,Sim,Moderada,Atípica,Sim,Sim,Não,Anormalidade ST-T,Sim
+74,33,M,100,78,175,62,79,252,104,103,31.3,Sim,Sim,Sim,Leve,Não-cardíaca,Sim,Não,Não,Hipertrofia ventricular esquerda,Não
+75,53,F,148,88,209,64,131,238,106,190,37.9,Sim,Não,Não,Intensa,Atípica,Não,Não,Sim,Normal,Não
+76,33,F,99,90,245,65,96,344,109,101,24.6,Sim,Não,Não,Leve,Não-cardíaca,Sim,Sim,Não,Anormalidade ST-T,Não
+77,51,M,125,92,245,45,168,121,78,127,19.1,Sim,Não,Sim,Leve,Nenhuma,Não,Não,Sim,Hipertrofia ventricular esquerda,Não
+78,64,M,159,65,154,46,125,156,90,178,20.9,Não,Sim,Não,Sedentário,Nenhuma,Sim,Não,Não,Normal,Sim
+79,82,F,144,94,154,70,131,153,73,179,18.5,Não,Sim,Não,Leve,Nenhuma,Não,Sim,Sim,Anormalidade ST-T,Não
+80,27,F,118,76,154,52,87,256,70,96,35.1,Ex-fumante,Não,Sim,Sedentário,Atípica,Não,Sim,Não,Hipertrofia ventricular esquerda,Não
+81,36,M,101,89,159,48,121,102,105,121,37.5,Não,Não,Não,Intensa,Atípica,Sim,Sim,Não,Anormalidade ST-T,Não
+82,28,F,112,67,244,57,172,305,79,156,39.4,Não,Não,Não,Moderada,Nenhuma,Não,Sim,Não,Hipertrofia ventricular esquerda,Não
+83,36,F,117,66,170,50,145,236,83,179,22.1,Não,Não,Não,Sedentário,Atípica,Não,Não,Sim,Normal,Não
+84,50,F,132,70,157,39,182,97,63,87,23.6,Ex-fumante,Não,Não,Intensa,Nenhuma,Sim,Não,Não,Anormalidade ST-T,Não
+85,29,M,128,83,251,50,141,207,62,76,34.3,Não,Não,Sim,Moderada,Atípica,Não,Sim,Não,Hipertrofia ventricular esquerda,Não
+86,56,M,108,68,168,58,114,307,60,151,32.9,Ex-fumante,Sim,Não,Moderada,Típica,Sim,Não,Sim,Normal,Não
+87,75,M,120,91,156,53,164,319,106,103,31.7,Sim,Sim,Não,Intensa,Não-cardíaca,Não,Não,Sim,Normal,Não
+88,66,M,131,89,282,52,102,362,95,116,35.0,Sim,Não,Sim,Sedentário,Típica,Não,Sim,Sim,Anormalidade ST-T,Não
+89,39,F,157,93,222,35,134,180,95,140,21.2,Não,Sim,Sim,Leve,Típica,Não,Sim,Sim,Normal,Sim
+90,66,F,144,73,296,56,77,334,95,144,32.3,Não,Não,Sim,Intensa,Atípica,Não,Sim,Sim,Normal,Sim
+91,55,F,114,81,305,39,150,243,101,158,39.5,Sim,Não,Sim,Moderada,Típica,Não,Sim,Não,Anormalidade ST-T,Sim
+92,31,M,114,84,307,56,133,161,107,153,38.6,Ex-fumante,Não,Sim,Leve,Não-cardíaca,Não,Não,Não,Anormalidade ST-T,Sim
+93,85,F,139,89,211,43,160,104,58,142,29.1,Ex-fumante,Não,Não,Sedentário,Nenhuma,Não,Sim,Não,Hipertrofia ventricular esquerda,Não
+94,50,F,102,85,163,66,119,265,90,143,20.1,Ex-fumante,Não,Não,Sedentário,Típica,Sim,Não,Não,Anormalidade ST-T,Não
+95,48,M,111,98,280,55,198,100,57,79,21.4,Não,Não,Não,Leve,Típica,Não,Não,Sim,Anormalidade ST-T,Não
+96,72,F,141,81,279,62,195,368,74,191,36.0,Não,Não,Sim,Intensa,Atípica,Sim,Não,Não,Hipertrofia ventricular esquerda,Não
+97,74,M,150,63,299,60,113,348,95,167,21.7,Ex-fumante,Sim,Sim,Sedentário,Típica,Sim,Não,Não,Anormalidade ST-T,Sim
+98,69,M,129,92,306,60,85,150,88,123,30.6,Ex-fumante,Não,Não,Moderada,Típica,Não,Não,Não,Hipertrofia ventricular esquerda,Não
+99,71,F,143,90,199,45,141,365,74,127,38.7,Não,Não,Sim,Intensa,Atípica,Não,Não,Não,Anormalidade ST-T,Sim
+100,68,F,160,85,238,79,107,228,57,143,39.0,Sim,Não,Não,Moderada,Não-cardíaca,Sim,Sim,Não,Hipertrofia ventricular esquerda,Não
+101,33,M,135,97,211,45,82,351,69,129,19.6,Não,Não,Não,Sedentário,Típica,Sim,Sim,Não,Hipertrofia ventricular esquerda,Não
+102,81,F,136,72,223,50,143,110,104,92,32.5,Sim,Sim,Sim,Intensa,Típica,Sim,Não,Não,Normal,Não
+103,80,F,162,62,152,49,97,251,73,186,39.8,Ex-fumante,Não,Sim,Intensa,Atípica,Sim,Sim,Não,Normal,Não
+104,66,F,148,71,153,77,156,231,91,119,22.3,Ex-fumante,Não,Não,Moderada,Nenhuma,Não,Sim,Sim,Normal,Não
+105,84,M,106,76,248,45,184,216,76,147,31.0,Ex-fumante,Sim,Não,Moderada,Típica,Sim,Sim,Não,Anormalidade ST-T,Sim
+106,68,F,147,67,313,48,164,394,69,126,39.1,Não,Sim,Não,Moderada,Não-cardíaca,Não,Sim,Sim,Hipertrofia ventricular esquerda,Não
+107,80,M,139,88,285,75,162,119,91,98,19.8,Ex-fumante,Sim,Sim,Leve,Atípica,Não,Sim,Sim,Hipertrofia ventricular esquerda,Não
+108,30,F,147,63,266,38,176,313,91,84,30.5,Ex-fumante,Não,Sim,Intensa,Atípica,Sim,Sim,Sim,Normal,Sim
+109,69,M,137,63,167,60,78,226,81,116,35.0,Ex-fumante,Não,Não,Intensa,Não-cardíaca,Não,Não,Sim,Hipertrofia ventricular esquerda,Não
+110,80,M,147,82,180,41,170,350,63,127,36.4,Sim,Não,Não,Intensa,Não-cardíaca,Sim,Sim,Não,Anormalidade ST-T,Sim
+111,37,M,99,86,307,79,74,203,68,87,20.7,Sim,Não,Sim,Leve,Nenhuma,Não,Não,Sim,Hipertrofia ventricular esquerda,Sim
+112,80,M,114,92,224,44,151,375,93,152,23.6,Sim,Sim,Não,Moderada,Atípica,Sim,Sim,Não,Hipertrofia ventricular esquerda,Não
+113,47,F,149,93,231,74,176,289,64,146,26.6,Ex-fumante,Não,Sim,Leve,Atípica,Sim,Não,Sim,Hipertrofia ventricular esquerda,Não
+114,51,M,124,75,215,43,154,120,83,164,20.5,Ex-fumante,Sim,Sim,Moderada,Não-cardíaca,Sim,Sim,Sim,Hipertrofia ventricular esquerda,Não
+115,60,M,132,73,235,49,73,188,67,100,34.6,Não,Sim,Sim,Intensa,Típica,Não,Não,Não,Anormalidade ST-T,Sim
+116,47,F,115,83,281,61,189,130,106,190,34.9,Não,Sim,Não,Moderada,Não-cardíaca,Sim,Sim,Sim,Normal,Sim
+117,84,F,124,69,200,51,128,274,91,132,29.2,Ex-fumante,Não,Não,Intensa,Não-cardíaca,Não,Sim,Não,Normal,Sim
+118,59,F,112,94,314,33,78,118,107,82,34.9,Não,Sim,Sim,Sedentário,Típica,Sim,Sim,Não,Anormalidade ST-T,Sim
+119,65,F,145,91,154,30,175,86,56,140,30.0,Não,Sim,Não,Leve,Nenhuma,Sim,Sim,Sim,Normal,Não
+120,41,F,115,85,170,53,173,315,91,132,39.8,Sim,Não,Sim,Sedentário,Nenhuma,Não,Não,Não,Hipertrofia ventricular esquerda,Não
+121,65,M,147,70,171,61,181,249,91,94,37.7,Sim,Sim,Sim,Intensa,Atípica,Sim,Sim,Não,Hipertrofia ventricular esquerda,Sim
+122,27,M,154,80,154,43,106,283,59,146,22.0,Sim,Não,Não,Intensa,Típica,Sim,Não,Sim,Normal,Não
+123,78,M,126,98,307,68,171,247,56,139,35.3,Não,Não,Sim,Moderada,Não-cardíaca,Não,Sim,Não,Normal,Não
+124,43,M,143,64,171,47,109,274,100,109,34.4,Não,Não,Sim,Sedentário,Nenhuma,Não,Não,Não,Anormalidade ST-T,Sim
+125,30,M,123,88,292,65,174,132,56,92,26.1,Sim,Não,Não,Sedentário,Atípica,Não,Não,Sim,Hipertrofia ventricular esquerda,Não
+126,82,M,142,93,193,73,167,166,63,138,25.0,Não,Sim,Sim,Leve,Não-cardíaca,Não,Não,Não,Anormalidade ST-T,Não
+127,48,F,159,75,310,61,120,314,61,104,25.1,Não,Não,Não,Moderada,Não-cardíaca,Não,Não,Sim,Anormalidade ST-T,Não
+128,85,M,137,80,195,55,151,229,102,195,39.3,Sim,Não,Não,Moderada,Não-cardíaca,Não,Sim,Sim,Hipertrofia ventricular esquerda,Não
+129,36,M,157,89,203,58,144,115,107,174,33.0,Sim,Não,Sim,Moderada,Típica,Não,Não,Sim,Anormalidade ST-T,Não
+130,55,F,135,92,257,64,79,264,99,91,20.9,Sim,Não,Sim,Sedentário,Não-cardíaca,Não,Não,Sim,Normal,Sim
+131,39,M,125,83,250,59,198,157,77,76,28.9,Não,Não,Sim,Sedentário,Típica,Não,Não,Não,Anormalidade ST-T,Não
+132,58,F,123,90,174,58,185,243,59,146,19.5,Ex-fumante,Sim,Sim,Moderada,Nenhuma,Sim,Sim,Sim,Hipertrofia ventricular esquerda,Sim
+133,60,F,131,74,253,70,117,175,95,180,27.0,Ex-fumante,Sim,Não,Intensa,Não-cardíaca,Sim,Sim,Sim,Anormalidade ST-T,Não
+134,76,M,141,66,287,41,163,246,67,187,21.0,Ex-fumante,Não,Não,Intensa,Não-cardíaca,Sim,Não,Não,Anormalidade ST-T,Não
+135,77,F,163,99,301,35,104,240,62,131,25.1,Sim,Não,Sim,Intensa,Não-cardíaca,Sim,Não,Não,Normal,Sim
+136,59,M,136,70,275,48,105,175,75,185,31.8,Não,Sim,Não,Leve,Típica,Não,Não,Não,Hipertrofia ventricular esquerda,Sim
+137,70,F,135,70,171,66,77,192,73,78,24.4,Ex-fumante,Não,Sim,Intensa,Não-cardíaca,Sim,Sim,Não,Hipertrofia ventricular esquerda,Não
+138,48,M,147,88,289,43,178,132,102,133,24.9,Sim,Não,Não,Moderada,Nenhuma,Não,Sim,Sim,Normal,Não
+139,62,F,157,99,311,57,112,395,63,122,36.0,Sim,Não,Não,Leve,Atípica,Não,Não,Não,Hipertrofia ventricular esquerda,Não
+140,68,M,111,86,165,47,102,147,70,107,33.8,Sim,Não,Não,Leve,Atípica,Não,Não,Não,Normal,Não
+141,81,M,131,92,221,74,164,312,86,153,31.0,Ex-fumante,Sim,Não,Moderada,Nenhuma,Não,Sim,Não,Normal,Não
+142,45,F,120,95,297,38,194,255,98,82,19.5,Ex-fumante,Não,Sim,Sedentário,Típica,Não,Não,Sim,Anormalidade ST-T,Sim
+143,69,M,159,79,190,47,93,264,71,91,26.5,Ex-fumante,Sim,Sim,Intensa,Atípica,Sim,Não,Sim,Hipertrofia ventricular esquerda,Sim
+144,38,F,101,68,301,44,183,84,55,157,36.1,Não,Sim,Não,Sedentário,Típica,Não,Sim,Sim,Normal,Sim
+145,81,F,114,84,184,71,106,115,88,72,31.6,Sim,Não,Não,Leve,Típica,Não,Não,Sim,Normal,Não
+146,33,M,133,84,239,57,150,151,70,140,32.4,Sim,Não,Sim,Moderada,Típica,Sim,Não,Não,Hipertrofia ventricular esquerda,Sim
+147,82,M,137,84,178,45,197,384,59,73,39.7,Não,Sim,Não,Intensa,Atípica,Sim,Não,Sim,Normal,Não
+148,25,F,108,62,165,80,171,339,73,198,35.0,Não,Não,Sim,Leve,Atípica,Sim,Não,Sim,Hipertrofia ventricular esquerda,Não
+149,76,M,139,80,250,67,86,238,99,181,34.2,Sim,Sim,Sim,Sedentário,Não-cardíaca,Sim,Não,Sim,Anormalidade ST-T,Sim
+150,67,M,110,60,185,74,72,163,86,158,29.7,Ex-fumante,Não,Sim,Moderada,Típica,Não,Sim,Sim,Anormalidade ST-T,Não

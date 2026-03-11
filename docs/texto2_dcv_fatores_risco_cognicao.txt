@@ -1,0 +1,73 @@
+Doenças Cardiovasculares: Fatores de Risco e Cognição
+
+Autores: Bruna Rafaela Magalhães de Azevedo, Débora Nemer Pinheiro, Maria Joana Mader Joaquim
+Instituição: Universidade Federal do Paraná
+Fonte: PePSIC/BVS - Revista Neuropsicologia Latinoamericana, v.9, n.2, 2017
+
+Resumo
+
+Doenças cardiovasculares ou seus fatores de risco podem predispor a doenças cerebrovasculares e, consequentemente, declínio cognitivo, por compartilharem a mesma fisiopatologia. O presente estudo objetivou identificar, descrever e analisar artigos científicos que relacionam doenças cardiovasculares e seus fatores de risco com o funcionamento cognitivo. Para tanto, 16 artigos foram escolhidos por relevância de conteúdo e discutidos a partir da análise de conteúdo temático, na qual três categorias foram criadas: doença cardiovascular e cognição, risco cardiovascular e cognição, e por fim, saúde cardiovascular e cognição. Os artigos demonstraram que há comprometimento cognitivo em decorrência tanto de doenças cardiovasculares como de fatores de risco cardiovasculares, ao passo que índices de saúde cardiovascular contribuíram para melhor desempenho cognitivo.
+
+Palavras-chave: cognição; cardiopatia; fatores de risco; neuropsicologia
+
+Introdução
+
+A partir da intercessão entre Cardiologia e Neuropsicologia, o tema deste trabalho foi escolhido em detrimento da escassez de artigos brasileiros que associam as doenças cardiovasculares e seus fatores de risco com o desempenho cognitivo.
+
+Atualmente as doenças cardiovasculares ainda representam o maior índice de mortalidade no Brasil, apesar de sua redução gradativa desde a década de 80. Essas doenças são de caráter sistêmico, o que implica no comprometimento de outros órgãos, em função da circulação sanguínea, como fonte de oxigênio e glicose.
+
+O cérebro é um dos principais órgãos afetados devido sua extrema dependência do sistema cardiovascular, tanto pela necessidade de eliminação do calor e eliminação de seus produtos metabólicos, bem como pelo suplemento de energia constante, necessária para seu bom funcionamento. Sendo assim, doenças cardiovasculares ou seus fatores de risco podem predispor a doenças cerebrovasculares e, consequentemente, declínio cognitivo, por compartilharem a mesma fisiopatologia.
+
+Neste sentido, alguns estudos epidemiológicos evidenciam que os fatores de risco vasculares podem estar na base do desenvolvimento de demências, por reduzir a perfusão cerebral e consequentemente comprometer a eliminação dos produtos metabólicos e o suplemento de oxigênio e glicose. Dessa forma, as demências, entre elas, a doença de Alzheimer, podem estar associadas à hemodinâmica microvascular do cérebro.
+
+As alterações que ocorrem nos vasos sanguíneos, como placas de gordura, as quais espessam as paredes desses vasos, podem interferir na perfusão cerebral, através da aterosclerose. Estas lesões podem ocorrer em qualquer artéria, no entanto, é comum que elas iniciem na artéria abdominal e evoluam para a carótida. As carótidas são artérias responsáveis por irrigar o encéfalo. Assim, qualquer anormalidade pode interferir na circulação cerebral.
+
+A constatação clínica do consequente declínio cognitivo, oriundo das doenças do sistema circulatório, são de grande relevância para o tratamento, pois interferem na adesão do paciente e em sua capacidade de autocuidado, visto que a qualidade de vida, a autoestima e a saúde em geral dependem das faculdades mentais, principalmente para o desempenho das atividades cotidianas.
+
+A partir de estudos que relacionam os fatores de risco cardiovascular ou as doenças cardiovasculares com o funcionamento cognitivo e da constatação de que os fatores de risco cardiovascular não incluíam práticas de saúde modificáveis, a Associação Americana do Coração (AHA) difundiu um novo conceito em sua publicação da Strategic Impact Goal Through 2020, a Saúde Cardiovascular.
+
+Este conceito se refere a quatro comportamentos saudáveis como: ausência de tabagismo, índice de massa corporal (IMC), atividade física e dieta dentro dos padrões recomendados, bem como três indicadores de saúde física como: pressão arterial, colesterol total e nível de glicose no sangue, também dentro dos valores esperados.
+
+Método
+
+Trata-se de uma revisão crítica de literatura, no qual os trabalhos selecionados não seguem uma metodologia pré-definida e visam analisar e sintetizar evidências sobre um determinado assunto.
+
+Para tanto, a busca de dados foi realizada nos bancos de dados da Medline e BioMed Central, entre janeiro de 2016 a julho de 2016, em inglês, devido à escassez de pesquisas nesse tema no Brasil. Também foram utilizados os operadores booleanos como AND, OR e NOT, juntamente com os seguintes descritores: "Cognition", "Cardiovascular Diseases", "Cardiovascular Risk Factors", "Neuropsychology".
+
+Foram selecionados 30 artigos para leitura na íntegra, dos quais 16 artigos foram escolhidos por relevância de conteúdo. Sendo assim, foram incluídos trabalhos publicados entre 2010 e 2015, os quais abordassem a associação direta entre o sistema cardiovascular e o funcionamento neuropsicológico em adultos ou idosos.
+
+Resultados e Discussão
+
+Doença Cardiovascular e Cognição
+
+Dos artigos encontrados, seis foram realizados nos Estados Unidos, quatro na Austrália, três na Inglaterra, um na Espanha, um na Noruega e um na Polônia, datados desde 2010 a 2015. Observa-se que a maior parte das pesquisas consiste em estudos de coorte, sendo quatro análises transversais, uma metanálise e uma revisão sistemática.
+
+Os estudos demonstraram comprometimento cognitivo em pacientes diagnosticados com doença isquêmica do coração, em relação aos participantes sadios, principalmente em relação a memória de trabalho, memória imediata, memória de longo prazo e funções executivas. Essas funções correspondem às áreas pré-frontais e hipocampo.
+
+Observou-se redução da perfusão cerebral no lobo frontal e temporal, do volume total cerebral e da espessura cortical, associados com pior desempenho nos testes de funções executivas e memória. A aterosclerose, por ser doença inflamatória que afeta as artérias em geral, pode também lesionar as carótidas e interferir na circulação encefálica.
+
+Verificou-se que quanto maiores os níveis de hemoglobina glicada, piores eram o desempenho em vários domínios como funções executivas, velocidade de processamento e linguagem.
+
+Risco Cardiovascular e Cognição
+
+Modelos preditivos foram desenvolvidos ao longo do tempo para avaliar o risco de desenvolvimento de doenças cardiovasculares, a partir da combinação de vários fatores de risco vasculares, como o escore de risco Framingham (ERF), o perfil de risco cardiovascular geral, risco de doença coronariana, escore de risco de demência (CAIDE), entre outros.
+
+Encontrou-se associação entre os modelos de risco cardiovasculares e medidas globais cognitivas de memória, funções executivas, raciocínio, linguagem, velocidade de processamento da informação e habilidade viso construtora, sugerindo que qualquer redução dos fatores de risco vasculares pode diminuir o risco de declínio cognitivo ou demência na terceira idade.
+
+Encontrou-se associação consistente entre o tabagismo, pressão sanguínea e diabetes com baixo desempenho cognitivo global, em longo prazo. A obesidade e a circunferência abdominal também foram associadas com alterações cognitivas.
+
+Todos os estudos concordam que os fatores de risco cardiovascular comprometem a cognição em maior ou menor grau, dependendo do domínio cognitivo afetado, inclusive demonstram alterações morfológicas cerebrais, minimizado pela escolaridade e estimulação cognitiva.
+
+Saúde Cardiovascular e Cognição
+
+A partir do constructo de Saúde Cardiovascular como uma ampliação dos fatores de risco cardiovascular, conforme estabelecidos pela Associação Americana do Coração (AHA), estudos observacionais se propuseram a associá-los com a cognição.
+
+Os seguintes indicadores de saúde cardiovascular ideal foram avaliados: nível de colesterol total, índice glicêmico, pressão arterial, índice de massa corporal (IMC), atividade física, presença ou ausência de tabagismo e dieta.
+
+Demonstrou-se associação entre os componentes ideais de saúde cardiovascular e desempenho nos testes neuropsicológicos. Quanto mais indicadores de saúde cardiovascular eram atingidos, melhores os resultados das avaliações da cognição.
+
+Considerações Finais
+
+Esta revisão configurou o primeiro estudo a sumarizar três categorias diferentes etiologicamente que envolvem o sistema cardiovascular e aspectos cognitivos. Apesar da heterogeneidade dos trabalhos, todos constataram o impacto da saúde e da doença cardiovascular nas funções neuropsicológicas, e como estes dois sistemas estão totalmente imbricados.
+
+Os artigos demonstraram que há comprometimento cognitivo oriundo tanto de doenças cardiovasculares como de fatores de risco cardiovascular, ao passo que índices de saúde cardiovascular contribuíam para melhora do desempenho cognitivo. Mais estudos ainda são necessários para elucidar os mecanismos subjacentes aos processos pelos quais ocorrem alterações no funcionamento cognitivo, possibilitando intervenções cada vez mais precoces.
